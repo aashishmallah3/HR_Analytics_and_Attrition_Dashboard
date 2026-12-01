@@ -1,0 +1,334 @@
+{
+  "name": "HR_Analytics_Dashboard",
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "en-US",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "tables": [
+      {
+        "name": "HR_Analytics",
+        "columns": [
+          {
+            "name": "EmpID",
+            "dataType": "string",
+            "sourceColumn": "EmpID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Age",
+            "dataType": "int64",
+            "sourceColumn": "Age",
+            "summarizeBy": "average"
+          },
+          {
+            "name": "AgeGroup",
+            "dataType": "string",
+            "sourceColumn": "AgeGroup",
+            "summarizeBy": "none",
+            "sortByColumn": "AgeGroupSort"
+          },
+          {
+            "name": "Attrition",
+            "dataType": "string",
+            "sourceColumn": "Attrition",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "BusinessTravel",
+            "dataType": "string",
+            "sourceColumn": "BusinessTravel",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "DailyRate",
+            "dataType": "int64",
+            "sourceColumn": "DailyRate",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Department",
+            "dataType": "string",
+            "sourceColumn": "Department",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "DistanceFromHome(KM)",
+            "dataType": "int64",
+            "sourceColumn": "DistanceFromHome(KM)",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Education",
+            "dataType": "int64",
+            "sourceColumn": "Education",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "EducationField",
+            "dataType": "string",
+            "sourceColumn": "EducationField",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "EmployeeCount",
+            "dataType": "int64",
+            "sourceColumn": "EmployeeCount",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "EmployeeNumber",
+            "dataType": "int64",
+            "sourceColumn": "EmployeeNumber",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "EnvironmentSatisfaction",
+            "dataType": "int64",
+            "sourceColumn": "EnvironmentSatisfaction",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Gender",
+            "dataType": "string",
+            "sourceColumn": "Gender",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "JobInvolvement",
+            "dataType": "int64",
+            "sourceColumn": "JobInvolvement",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "JobLevel",
+            "dataType": "int64",
+            "sourceColumn": "JobLevel",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "JobRole",
+            "dataType": "string",
+            "sourceColumn": "JobRole",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "JobSatisfaction",
+            "dataType": "int64",
+            "sourceColumn": "JobSatisfaction",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MaritalStatus",
+            "dataType": "string",
+            "sourceColumn": "MaritalStatus",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MonthlyIncome",
+            "dataType": "int64",
+            "sourceColumn": "MonthlyIncome",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "SalarySlab",
+            "dataType": "string",
+            "sourceColumn": "SalarySlab",
+            "summarizeBy": "none",
+            "sortByColumn": "SalarySlabSort"
+          },
+          {
+            "name": "HourlyRate",
+            "dataType": "double",
+            "sourceColumn": "HourlyRate",
+            "summarizeBy": "average",
+            "formatString": "0.00"
+          },
+          {
+            "name": "NumCompaniesWorked",
+            "dataType": "int64",
+            "sourceColumn": "NumCompaniesWorked",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Over18",
+            "dataType": "string",
+            "sourceColumn": "Over18",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "OverTime",
+            "dataType": "string",
+            "sourceColumn": "OverTime",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "SalaryHike %",
+            "dataType": "int64",
+            "sourceColumn": "SalaryHike %",
+            "summarizeBy": "average"
+          },
+          {
+            "name": "PerformanceRating",
+            "dataType": "int64",
+            "sourceColumn": "PerformanceRating",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "RelationshipSatisfaction",
+            "dataType": "int64",
+            "sourceColumn": "RelationshipSatisfaction",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "StandardWorkingHours",
+            "dataType": "int64",
+            "sourceColumn": "StandardWorkingHours",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "StockOptionLevel",
+            "dataType": "int64",
+            "sourceColumn": "StockOptionLevel",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "TotalExperience(Years)",
+            "dataType": "int64",
+            "sourceColumn": "TotalExperience(Years)",
+            "summarizeBy": "average"
+          },
+          {
+            "name": "TrainingsLastYear",
+            "dataType": "int64",
+            "sourceColumn": "TrainingsLastYear",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "WorkLifeBalance",
+            "dataType": "int64",
+            "sourceColumn": "WorkLifeBalance",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "YearsatCompany",
+            "dataType": "int64",
+            "sourceColumn": "YearsatCompany",
+            "summarizeBy": "average"
+          },
+          {
+            "name": "YearsinCurrentRole",
+            "dataType": "int64",
+            "sourceColumn": "YearsinCurrentRole",
+            "summarizeBy": "average"
+          },
+          {
+            "name": "YearsSincePromotion",
+            "dataType": "int64",
+            "sourceColumn": "YearsSincePromotion",
+            "summarizeBy": "average"
+          },
+          {
+            "name": "YearsWithCurrManager",
+            "dataType": "int64",
+            "sourceColumn": "YearsWithCurrManager",
+            "summarizeBy": "average"
+          },
+          {
+            "name": "AgeGroupSort",
+            "dataType": "int64",
+            "sourceColumn": "AgeGroupSort",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "SalarySlabSort",
+            "dataType": "int64",
+            "sourceColumn": "SalarySlabSort",
+            "summarizeBy": "none",
+            "isHidden": true
+          }
+        ],
+        "measures": [
+          {
+            "name": "Total Employees",
+            "expression": "COUNTROWS('HR_Analytics')",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Attrition Count",
+            "expression": "CALCULATE(COUNTROWS('HR_Analytics'), 'HR_Analytics'[Attrition] = \"Yes\")",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Active Employees",
+            "expression": "[Total Employees] - [Attrition Count]",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Attrition Rate %",
+            "expression": "DIVIDE([Attrition Count], [Total Employees], 0)",
+            "formatString": "0.0%"
+          },
+          {
+            "name": "Average Age",
+            "expression": "AVERAGE('HR_Analytics'[Age])",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Avg Experience",
+            "expression": "AVERAGE('HR_Analytics'[YearsatCompany])",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Avg Total Experience",
+            "expression": "AVERAGE('HR_Analytics'[TotalExperience(Years)])",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Avg Monthly Income",
+            "expression": "AVERAGE('HR_Analytics'[MonthlyIncome])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Retention Rate %",
+            "expression": "DIVIDE([Active Employees], [Total Employees], 0)",
+            "formatString": "0.0%"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "HR_Analytics",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(CsvFilePath), [Delimiter=\",\", Columns=37, Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(#\"Promoted Headers\",{{\"EmpID\", type text}, {\"Age\", Int64.Type}, {\"AgeGroup\", type text}, {\"Attrition\", type text}, {\"BusinessTravel\", type text}, {\"DailyRate\", Int64.Type}, {\"Department\", type text}, {\"DistanceFromHome(KM)\", Int64.Type}, {\"Education\", Int64.Type}, {\"EducationField\", type text}, {\"EmployeeCount\", Int64.Type}, {\"EmployeeNumber\", Int64.Type}, {\"EnvironmentSatisfaction\", Int64.Type}, {\"Gender\", type text}, {\"JobInvolvement\", Int64.Type}, {\"JobLevel\", Int64.Type}, {\"JobRole\", type text}, {\"JobSatisfaction\", Int64.Type}, {\"MaritalStatus\", type text}, {\"MonthlyIncome\", Int64.Type}, {\"SalarySlab\", type text}, {\"HourlyRate\", type number}, {\"NumCompaniesWorked\", Int64.Type}, {\"Over18\", type text}, {\"OverTime\", type text}, {\"SalaryHike %\", Int64.Type}, {\"PerformanceRating\", Int64.Type}, {\"RelationshipSatisfaction\", Int64.Type}, {\"StandardWorkingHours\", Int64.Type}, {\"StockOptionLevel\", Int64.Type}, {\"TotalExperience(Years)\", Int64.Type}, {\"TrainingsLastYear\", Int64.Type}, {\"WorkLifeBalance\", Int64.Type}, {\"YearsatCompany\", Int64.Type}, {\"YearsinCurrentRole\", Int64.Type}, {\"YearsSincePromotion\", Int64.Type}, {\"YearsWithCurrManager\", Int64.Type}}),",
+                "    #\"Normalized BusinessTravel\" = Table.ReplaceValue(#\"Changed Type\",\"TravelRarely\",\"Travel_Rarely\",Replacer.ReplaceValue,{\"BusinessTravel\"}),",
+                "    #\"Added AgeGroupSort\" = Table.AddColumn(#\"Normalized BusinessTravel\", \"AgeGroupSort\", each if [AgeGroup] = \"18-25\" then 1 else if [AgeGroup] = \"26-35\" then 2 else if [AgeGroup] = \"36-45\" then 3 else if [AgeGroup] = \"46-55\" then 4 else 5, Int64.Type),",
+                "    #\"Added SalarySlabSort\" = Table.AddColumn(#\"Added AgeGroupSort\", \"SalarySlabSort\", each if [SalarySlab] = \"0-3 LPA\" then 1 else if [SalarySlab] = \"3-6 LPA\" then 2 else if [SalarySlab] = \"6-10 LPA\" then 3 else 4, Int64.Type)",
+                "in",
+                "    #\"Added SalarySlabSort\""
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "expressions": [
+      {
+        "name": "CsvFilePath",
+        "kind": "m",
+        "expression": [
+          "\"C:\\Users\\Aashish\\.gemini\\antigravity\\scratch\\HRAnalyticsPowerBIDashboard\\data\\HR_Analytics.csv\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]"
+        ]
+      }
+    ]
+  }
+}

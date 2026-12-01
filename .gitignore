@@ -1,0 +1,23 @@
+# Power BI Desktop / Project local cache & user settings
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+**/.pbi/*.abf
+*.pbix
+*.pbit
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python / Virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Editor / IDE
+.vscode/*
+!.vscode/settings.json
+.idea/

@@ -1,0 +1,34 @@
+// ============================================================================
+// HR Analytics Dashboard - DAX Measures (Table: HR_Analytics)
+// ============================================================================
+
+Total Employees =
+COUNTROWS('HR_Analytics')
+
+Attrition Count =
+CALCULATE(
+    COUNTROWS('HR_Analytics'),
+    'HR_Analytics'[Attrition] = "Yes"
+)
+
+Active Employees =
+[Total Employees] - [Attrition Count]
+
+Attrition Rate % =
+DIVIDE([Attrition Count], [Total Employees], 0)
+
+Average Age =
+AVERAGE('HR_Analytics'[Age])
+
+Avg Experience =
+AVERAGE('HR_Analytics'[YearsatCompany])
+
+// Optional supplementary metrics
+Avg Total Experience =
+AVERAGE('HR_Analytics'[TotalExperience(Years)])
+
+Avg Monthly Income =
+AVERAGE('HR_Analytics'[MonthlyIncome])
+
+Retention Rate % =
+DIVIDE([Active Employees], [Total Employees], 0)
